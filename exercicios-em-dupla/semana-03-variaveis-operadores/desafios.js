@@ -211,6 +211,10 @@ console.log("saldoBanco mudou para", saldoBanco, "| cpf continua", cpf);
    Meu nome é Duda, tenho 19 anos e moro em Santo Amaro. */
 // ✍️ SOLUÇÃO DA DUPLA:
 
+let fraseApresentacao = "Meu nome é " +
+nome + ", tenho " + idade + "anos e moro em " + bairro + ".";
+console.log(fraseApresentacao);
+
 
 /* ═══ EXERCÍCIO 13 — 🖥️ Aparecer NA PÁGINA (DOM) ═══
    CONTEXTO: console é para dev; usuário vê a PÁGINA. Hora do DOM!
