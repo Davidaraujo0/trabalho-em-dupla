@@ -28,6 +28,11 @@
    RESULTADO ESPERADO: 🚌 675P na plataforma! */
 // ✍️ SOLUÇÃO DA DUPLA:
 
+let chegou = true;
+
+if (chegou) {
+   console.log(" 🚌 675P na plataforma! ");
+}
 
 /* ═══ EXERCÍCIO 2 — 🎂 Entra ou não entra? ═══
    CONTEXTO: portaria do rolê 18+.
@@ -37,6 +42,13 @@
    RESULTADO ESPERADO: Hoje não, campeão */
 // ✍️ SOLUÇÃO DA DUPLA:
 
+let idade = 17;
+
+if (idade >= 18) {
+   console.log("Pode entrar");
+} else if (idade <= 18){
+   console.log("Hoje não, campeão");
+}
 
 /* ═══ EXERCÍCIO 3 — 🎓 Aprovado, recuperação ou reprovado? ═══
    CONTEXTO: a nota da UC saiu!
@@ -51,6 +63,16 @@
    RESULTADO ESPERADO: Recuperação 📚 */
 // ✍️ SOLUÇÃO DA DUPLA:
 
+let nota = 6;
+
+if (nota >= 7) {
+   console.log("Aprovado!");
+} else if (nota >= 5) {
+   console.log("Recuperação 📚 ");
+} else {
+   console.log("Reprovado");
+}
+
 
 /* ═══ EXERCÍCIO 4 — 🍨 Quem paga o açaí? ═══
    CONTEXTO: par ou ímpar para decidir quem paga o açaí depois
@@ -60,6 +82,14 @@
    DICA: par é quando  numero % 2 === 0
    RESULTADO ESPERADO: ÍMPAR — perdeu, paga o açaí 🍨 */
 // ✍️ SOLUÇÃO DA DUPLA:
+
+let numero = 7;
+
+if (numero % 2 === 0) {
+   console.log("PAR - você venceu!");
+} else {
+   console.log("IMPAR - perdeu, paga o açai 🍨");
+}
 
 
 /* ═══ EXERCÍCIO 5 — 📅 Promoção do dia (switch) ═══
@@ -77,6 +107,23 @@
 // ✍️ SOLUÇÃO DA DUPLA:
 
 
+let dia = "quarta";
+
+switch (dia) {
+   case "segunda":
+      console.log("pastel R$ 5");
+      break;
+      case "quarta":
+         console.log("caldo de cana em dobro");
+         break;
+         case "sexta":
+            console.log("combo R$ 15");
+            break;
+            default:
+               console.log("Sem promoção hoje");
+}
+
+
 /* ═══ EXERCÍCIO 6 — 🎫 Meia ou inteira? (ternário) ═══
    CONTEXTO: cinema no Shopping. Estudante paga meia.
    TAREFA: crie 'estudante' (true) e resolva NUMA LINHA SÓ com o
@@ -84,6 +131,11 @@
    EXEMPLO (molde):  let msg = temSol ? "praia" : "filme em casa";
    RESULTADO ESPERADO: Meia: R$ 15 */
 // ✍️ SOLUÇÃO DA DUPLA:
+
+let estudante = true;
+let msg = estudante ? "Meia R$ 15":
+"Inteira R$ 30";
+console.log(msg);
 
 
 /* ═══ EXERCÍCIO 7 — 🪪 Balada: RG *E* 18+ ═══
@@ -95,6 +147,14 @@
    RESULTADO ESPERADO: Barrado no baile */
 // ✍️ SOLUÇÃO DA DUPLA:
 
+let idadeBalada = 19;
+let temRG = false;
+
+if (idadeBalada >= 18 && temRG) {
+   console.log("Entrou ! ");
+} else {
+   console.log("Barrado no baile");
+}
 
 /* ═══ EXERCÍCIO 8 — 💸 Desconto: estudante OU aniversariante ═══
    CONTEXTO: a pizzaria dá 20% se você é estudante OU se é seu
@@ -103,6 +163,15 @@
    mostre "Tem desconto!" ou "Preço cheio" usando ||.
    RESULTADO ESPERADO: Tem desconto! */
 // ✍️ SOLUÇÃO DA DUPLA:
+
+let eEstudante = false;
+let eAniversariante = true;
+
+if (eEstudante || eAniversariante) {
+   console.log("Tem desconto");
+} else {
+   console.log("Preço cheio");
+}
 
 
 /* ═══ EXERCÍCIO 9 — 🛡️ Campo vazio não passa ═══
@@ -113,6 +182,14 @@
    RESULTADO ESPERADO: ⚠️ Preencha o nome! */
 // ✍️ SOLUÇÃO DA DUPLA:
 
+let nomeDigitado = "";
+
+if (nomeDigitado === "") {
+   console.log("⚠️ Preencha o nome!");
+} else {
+   console;log("Cadastro ok");
+}
+
 
 /* ═══ EXERCÍCIO 10 — 🛡️ Número que não é número ═══
    CONTEXTO: alguém digitou "abc" no valor da recarga do bilhete 🚌.
@@ -121,6 +198,14 @@
    DICA: isNaN(x) devolve true quando x é NaN.
    RESULTADO ESPERADO: ⚠️ Valor inválido */
 // ✍️ SOLUÇÃO DA DUPLA:
+
+let valor = Number("abc");
+
+if (isNaN(valor)) {
+   console.log(" ⚠️ Valor inválido ");
+} else {
+   console.log("Valor: " + valor);
+}
 
 
 /* ═══ EXERCÍCIO 11 — 🏧 O caixa eletrônico desconfiado ═══
@@ -137,6 +222,17 @@
    DICA: if / else if / else — e teste também com saque = 30 e 200.
    RESULTADO ESPERADO (com 35): Só notas de 10! */
 // ✍️ SOLUÇÃO DA DUPLA:
+
+let saldoConta = 100;
+let saque = 35;
+
+if (saque > saldoConta) {
+   console.log("saida insuficiente");
+} else if (saque % 10 !== 0) {
+   console.log("Só notas de 10!");
+} else {
+   console.log("💵 Pode sacar");
+}
 
 
 /* ═══ EXERCÍCIO 12 — 🔧 REFATORE este código feio ═══
@@ -156,6 +252,16 @@
    DICA: quem começa pelo maior nunca precisa do "e menor que".
    RESULTADO ESPERADO: Prata */
 // ✍️ SOLUÇÃO DA DUPLA:
+
+ let pontos = 85;
+       if (pontos >= 90)
+          { console.log("Ouro"); }
+       if (pontos >= 70 && pontos < 90)
+          { console.log("Prata"); }
+       if (pontos >= 50 && pontos < 70)
+          { console.log("Bronze"); }
+       if (pontos < 50)
+          { console.log("Sem medalha"); }
 
 
 /* ═══ EXERCÍCIO 13 — 🍕 Guard clause: pare cedo ═══
@@ -188,6 +294,18 @@ console.log(dividirPizza(60, 4)); // Cada um paga R$ 15
    RESULTADO ESPERADO: Corrida: R$ 26.1 */
 // ✍️ SOLUÇÃO DA DUPLA:
 
+let km = 12;
+let bandeirada = 5;
+let valorPorkm = 2
+
+let total = bandeirada + (km * valorPorkm);
+
+if ( km >= 10) {
+   total = total * 0.9;
+}
+
+console.log("Corrida: R$ " + total);
+
 
 /* ═══ EXERCÍCIO 15 — 🏆 DESAFIO DA DUPLA: posso pedir pizza? ═══
    CONTEXTO: sexta à noite, jogo do Brasil 🇧🇷. Você pede pizza SE:
@@ -206,8 +324,15 @@ console.log(dividirPizza(60, 4)); // Cada um paga R$ 15
    RESULTADO ESPERADO: 🍕 PEDE A PIZZA! */
 // ✍️ SOLUÇÃO DA DUPLA:
 
+let grana = 60;
+let fimDeSemana = false;
+let  brasilJoga = true;
 
-
+if (grana >= 50 && (fimDeSemana || brasilJoga)) {
+   console.log("🍕 PEDE A PIZZA!");
+} else {
+   console.log("Miojo hoje");
+}
 /* ============================================================
    ✅ CHECKLIST FINAL DA DUPLA
    [ ] Todas as saídas batem com o resultado esperado?

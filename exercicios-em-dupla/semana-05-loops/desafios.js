@@ -32,6 +32,13 @@
    RESULTADO ESPERADO: 3 / 2 / 1 / ⚽ GOOOOL! */
 // ✍️ SOLUÇÃO DA DUPLA:
 
+let n = 3;
+       while (n > 0) {
+         console.log(n);
+         n--;
+       }
+
+       console.log("⚽ GOOOOL!")
 
 /* ═══ EXERCÍCIO 2 — 💰 Juntando grana para o rolê ═══
    CONTEXTO: o show custa R$ 120. Você guarda R$ 25 por semana.
@@ -48,6 +55,15 @@
    Semana 1: R$ 25 ... Semana 5: R$ 125 / 🎫 Deu! Bora pro show! */
 // ✍️ SOLUÇÃO DA DUPLA:
 
+let guardado = 0;
+let semana = 0;
+
+while (guardado < 120) {
+   semana ++;
+   guardado += 25;
+   console.log("Semna " + semana + ": R$" + guardado);
+}
+console.log("🎫 Deu! Bora pro show");
 
 /* ═══ EXERCÍCIO 3 — 🔐 A senha do wifi (do-while) ═══
    CONTEXTO: você tenta a senha do wifi da lanchonete ATÉ acertar —
@@ -60,6 +76,15 @@
    RESULTADO ESPERADO: Tentativa 1... / 2... / 3... / 🔓 Conectou! */
 // ✍️ SOLUÇÃO DA DUPLA:
 
+let tentativa = 1;
+
+do {
+   console.log("Tentativa" +  tentativa + "...");
+   tentativa++;
+} while (tentativa <= 3);
+
+console.log(" 🔓 Conectou!")
+
 
 /* ═══ EXERCÍCIO 4 — 📣 A torcida no busão ═══
    CONTEXTO: a torcida voltando do jogo grita 5 vezes no 675P.
@@ -70,7 +95,9 @@
        }
    RESULTADO ESPERADO: Grito 1 ... Grito 5 (cinco linhas) */
 // ✍️ SOLUÇÃO DA DUPLA:
-
+ for (let i = 1; i <= 5; i++) {
+         console.log("Grito" + i + ": Brasil!");
+    }
 
 /* ═══ EXERCÍCIO 5 — ✖️ Tabuada do 7 ═══
    CONTEXTO: o clássico — mas agora quem escreve é o código.
@@ -79,6 +106,9 @@
    DICA: dentro do loop:  console.log("7 x " + i + " = " + (7 * i));
    RESULTADO ESPERADO: 10 linhas, de 7 x 1 = 7 até 7 x 10 = 70 */
 // ✍️ SOLUÇÃO DA DUPLA:
+for (let i = 1; i <= 10; i++) {
+   console.log("7 x " + " = " +(7 * i));
+}
 
 
 /* ═══ EXERCÍCIO 6 — 💸 Quanto foi a semana? ═══
@@ -86,41 +116,58 @@
    (busão, lanche, açaí, recarga, rolê).
    TAREFA: some tudo com for (o padrão ACUMULADOR: total começa
    em 0) e mostre:  Total da semana: R$ <valor>  */
-let gastos = [8.8, 15, 12, 20, 30];
-/* DICA: for (let i = 0; i < gastos.length; i++) { total = total + gastos[i]; }
+   /* DICA: for (let i = 0; i < gastos.length; i++) { total = total + gastos[i]; }
    RESULTADO ESPERADO: Total da semana: R$ 85.8 */
-// ✍️ SOLUÇÃO DA DUPLA:
+   // ✍️ SOLUÇÃO DA DUPLA:
+   let gastos = [8.8, 15, 12, 20, 30];
+   let total = 0;
 
+   for (let i = 0; i < gastos.length; i++) {
+      total = total + gastos[i];
+   }
+console.log("Total da semna R$" + total);
 
 /* ═══ EXERCÍCIO 7 — 🍕 A lista da pizza (for...of) ═══
    CONTEXTO: convidados confirmados para a pizza da vitória: */
-let convidados = ["Duda", "Rebeca", "João", "Vitor"];
-/* TAREFA: use for...of para mostrar "🍕 <nome> confirmou!"
+   /* TAREFA: use for...of para mostrar "🍕 <nome> confirmou!"
    para cada um.
    EXEMPLO (molde):
-       for (let item of lista) {
-         console.log(item);
-       }
-   DICA: o for...of te dá o ITEM direto — sem [i], sem length.
-   RESULTADO ESPERADO: 4 linhas de confirmação */
-// ✍️ SOLUÇÃO DA DUPLA:
+   for (let item of lista) {
+      console.log(item);
+      }
+      DICA: o for...of te dá o ITEM direto — sem [i], sem length.
+      RESULTADO ESPERADO: 4 linhas de confirmação */
+      // ✍️ SOLUÇÃO DA DUPLA:
+      
+      let convidados = ["Duda", "Rebeca", "João", "Vitor"];
 
+      for (let nome of convidados) {
+         console.log(" 🍕 " + nome + " confirmou! ");
+      }
 
 /* ═══ EXERCÍCIO 8 — 🎂 Quantos podem ir na balada? ═══
    CONTEXTO: as idades da galera: */
-let idades = [17, 19, 22, 16, 18];
-/* TAREFA: use for (ou for...of) + if para CONTAR quantos têm
+   /* TAREFA: use for (ou for...of) + if para CONTAR quantos têm
    18 ou mais e mostre:  Liberados: <n> de 5
    🧠 COMO PENSAR:
-      1º o contador nasce ANTES do loop, valendo 0
-      2º o loop visita cada idade, uma por vez
-      3º o if é o segurança: só deixa o ++ acontecer se >= 18
-      4º o resultado só é mostrado DEPOIS do loop terminar
+   1º o contador nasce ANTES do loop, valendo 0
+   2º o loop visita cada idade, uma por vez
+   3º o if é o segurança: só deixa o ++ acontecer se >= 18
+   4º o resultado só é mostrado DEPOIS do loop terminar
    DICA: padrão CONTADOR — 'liberados' começa em 0 e faz ++ só
    quando o if deixa.
    RESULTADO ESPERADO: Liberados: 3 de 5 */
-// ✍️ SOLUÇÃO DA DUPLA:
+   // ✍️ SOLUÇÃO DA DUPLA:
+   
+   let idades = [17, 19, 22, 16, 18];
+   let liberados = 0;
 
+   for (let idade of idades) {
+      if (idade >= 18) {
+         liberados++;
+      }
+   }
+console.log("Liberados:" + liberados + " de 5");
 
 /* ═══ EXERCÍCIO 9 — 🎆 Réveillon na Paulista ═══
    CONTEXTO: contagem regressiva do ano novo!
@@ -129,58 +176,91 @@ let idades = [17, 19, 22, 16, 18];
    RESULTADO ESPERADO: 10, 9, ..., 1, 🎆 FELIZ ANO NOVO! */
 // ✍️ SOLUÇÃO DA DUPLA:
 
+for (let i = 10; i >= 1; i--) {
+   console.log(i);
+}
+console.log("🎆 FELIZ ANO NOVO!")
 
 /* ═══ EXERCÍCIO 10 — 🎓 A média da turma ═══
    CONTEXTO: as notas do grupo de estudos: */
-let notas = [7, 9, 6, 10, 8];
-/* TAREFA: some com for e divida pelo número de notas — use
+   /* TAREFA: some com for e divida pelo número de notas — use
    notas.length nas DUAS pontas (na condição e na divisão).
    Mostre:  Média da turma: <valor>
    DICA: use um acumulador com nome NOVO (ex.: soma) — o 'total'
    já nasceu no exercício 6, e um let só nasce uma vez!
    RESULTADO ESPERADO: Média da turma: 8 */
-// ✍️ SOLUÇÃO DA DUPLA:
+   // ✍️ SOLUÇÃO DA DUPLA:
+   let notas = [7, 9, 6, 10, 8];
+   let soma = 0;
+
+   for (let i = 0; i < notas.length; i++) {
+      soma = soma + notas[i];
+   }
+
+   let media = soma / notas.length;
+   console.log("Média da turma:" + media);
 
 
 /* ═══ EXERCÍCIO 11 — 🍕 Cardápio combinado (loop aninhado) ═══
    CONTEXTO: a pizzaria monta o cardápio combinando cada sabor
    com cada borda: */
-let sabores = ["calabresa", "frango", "marguerita"];
-let bordas = ["catupiry", "cheddar"];
-/* TAREFA: use um for...of DENTRO de outro para mostrar TODAS as
+   /* TAREFA: use um for...of DENTRO de outro para mostrar TODAS as
    combinações:  "calabresa com borda de catupiry" ...
    🧠 COMO PENSAR:
-      1º o loop de FORA pega UM sabor e segura ele
-      2º para ESSE sabor, o de DENTRO passa por TODAS as bordas
-      3º a frase usa as duas variáveis: sabor + " com borda de " + borda
-      4º simulem no papel: quantas linhas vão sair? (3 × 2)
+   1º o loop de FORA pega UM sabor e segura ele
+   2º para ESSE sabor, o de DENTRO passa por TODAS as bordas
+   3º a frase usa as duas variáveis: sabor + " com borda de " + borda
+   4º simulem no papel: quantas linhas vão sair? (3 × 2)
    DICA: o de fora anda nos sabores; o de dentro, nas bordas.
    RESULTADO ESPERADO: 6 combinações (3 x 2) */
-// ✍️ SOLUÇÃO DA DUPLA:
+   // ✍️ SOLUÇÃO DA DUPLA:
+   
+   let sabores = ["calabresa", "frango", "marguerita"];
+   let bordas = ["catupiry", "cheddar"];
 
+   for (let sabor of sabores) {
+      for (let borda of bordas) {
+         console.log(sabor + " com borda de " + borda);
+      }
+   }
 
 /* ═══ EXERCÍCIO 12 — 🚌 Achou, parou (break) ═══
    CONTEXTO: você procura o 675P no painel do terminal — quando
    acha, para de ler o painel. */
-let linhas = ["637P", "695X", "675P", "746A", "709M"];
-/* TAREFA: percorra com for...of; quando achar "675P", mostre
+   /* TAREFA: percorra com for...of; quando achar "675P", mostre
    "🚌 Achei o 675P!" e use break para parar. Mostre também
    "vendo: <linha>" a cada checagem, para PROVAR que parou.
    RESULTADO ESPERADO: vendo: 637P / vendo: 695X / 🚌 Achei o 675P!
    (746A e 709M NÃO aparecem) */
-// ✍️ SOLUÇÃO DA DUPLA:
+   // ✍️ SOLUÇÃO DA DUPLA:
+   
+   let linhas = ["637P", "695X", "675P", "746A", "709M"];
 
+   for (let linha of linhas) {
+      console.log("vendo: " + linha);
+      if (linha === "657P") {
+         console.log("🚌 Achei o 675P!");
+         break;
+      }
+   }
 
 /* ═══ EXERCÍCIO 13 — 🧾 Pulando os zerados (continue) ═══
    CONTEXTO: extrato do mês — dias sem gasto aparecem como 0 e
    não interessam. */
-let extrato = [12, 0, 25, 0, 8];
-/* TAREFA: percorra com for...of; se o valor for 0, use continue
+   /* TAREFA: percorra com for...of; se o valor for 0, use continue
    para pular; senão mostre "gasto: R$ <valor>".
    DICA: continue = "pula ESTA volta e segue para a próxima".
    RESULTADO ESPERADO: gasto: R$ 12 / gasto: R$ 25 / gasto: R$ 8 */
-// ✍️ SOLUÇÃO DA DUPLA:
+   // ✍️ SOLUÇÃO DA DUPLA:
+   
+   let extrato = [12, 0, 25, 0, 8];
 
+   for (let valor of extrato) {
+      if (valor === 0) {
+         continue;
+      }
+      console.log("gasto: R$ " + valor);
+   }
 
 /* ═══ EXERCÍCIO 14 — 🐛 CONSERTE o loop infinito ═══
    CONTEXTO: um colega escreveu isto e a aba dele TRAVOU:
@@ -195,24 +275,43 @@ let extrato = [12, 0, 25, 0, 8];
    RESULTADO ESPERADO: Faltam 5... até Faltam 1... e o loop PARA. */
 // ✍️ SOLUÇÃO DA DUPLA (a versão consertada):
 
+let fila = 5
+while (fila > 0) {
+   console.log("Faltam " + fila + " pessoas na fila do RG");
+   fila--;
+}
 
 /* ═══ EXERCÍCIO 15 — 🏆 DESAFIO DA DUPLA: fechamento do caixa ═══
    CONTEXTO: sexta de jogo do Brasil, a lanchonete vendeu MUITO: */
-let vendas = [35, 80, 12, 95, 47, 60];
-/* TAREFA: com UM ÚNICO for, descubra e mostre:
+   /* TAREFA: com UM ÚNICO for, descubra e mostre:
    a) o total vendido               → Total: R$ 329
    b) a MAIOR venda do dia          → Maior venda: R$ 95
    🧠 COMO PENSAR:
-      1º DOIS acumuladores antes do loop: totalVendas (soma) e
-         maior (recorde) — nomes novos: 'total' já existe no ex. 6!
-      2º dentro do MESMO for: somo SEMPRE; comparo SEMPRE
-      3º o if do recorde: se a venda da vez bate o recorde, ela vira o novo
-      4º os dois console.log ficam DEPOIS do loop
+   1º DOIS acumuladores antes do loop: totalVendas (soma) e
+   maior (recorde) — nomes novos: 'total' já existe no ex. 6!
+   2º dentro do MESMO for: somo SEMPRE; comparo SEMPRE
+   3º o if do recorde: se a venda da vez bate o recorde, ela vira o novo
+   4º os dois console.log ficam DEPOIS do loop
    DICA para o (b): guarde 'maior' começando em 0; dentro do
    loop, if (vendas[i] > maior) { maior = vendas[i]; }
    BÔNUS para discutir: por que 'maior' começa em 0 e não em 100?
    RESULTADO ESPERADO: Total: R$ 329 / Maior venda: R$ 95 */
-// ✍️ SOLUÇÃO DA DUPLA:
+   // ✍️ SOLUÇÃO DA DUPLA:
+   
+   let vendas = [35, 80, 12, 95, 47, 60];
+   let totalVendas = 0;
+   let maior = 0;
+
+   for (let i = 0; i < vendas.length; i++) {
+      totalVendas += vendas[i];
+
+      if (vendas[i] > maior) {
+         maior = vendas[i];
+      }
+   }
+
+   console.log("Total: RG " + totalVendas);
+   console.log("Maior venda: RG " + maior);
 
 
 

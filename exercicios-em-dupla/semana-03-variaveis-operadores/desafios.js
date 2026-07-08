@@ -229,6 +229,11 @@ console.log(fraseApresentacao);
    RESULTADO ESPERADO: a frase aparece na caixa da página. */
 // ✍️ SOLUÇÃO DA DUPLA:
 
+let elementoSaida = 
+document.getElementById("saida");
+elementoSaida.textContent =
+fraseApresentacao;
+
 
 /* ═══ EXERCÍCIO 14 — ⌨️ Lendo o input ═══
    CONTEXTO: o usuário digita o nome dele — você lê.
@@ -245,7 +250,12 @@ console.log(fraseApresentacao);
    DICA: valor de input =  document.getElementById("nomeInput").value
    RESULTADO ESPERADO: digitou "Rebeca" e clicou → Bem-vindo(a), Rebeca! */
 function aoClicar() {
-  // ✍️ SOLUÇÃO DA DUPLA:
+   let inputNome =
+   document.getElementById("nomeInput");
+   let nomeDigitado = inputNome.value;
+   let mensagem = "Bem vindo," + nomeDigitado + "!";
+
+   document.getElementById("saida").textContent = mensagem;
 
 }
 document.getElementById("btn").addEventListener("click", aoClicar);
@@ -266,6 +276,18 @@ document.getElementById("btn").addEventListener("click", aoClicar);
    RESULTADO ESPERADO: Cada um paga: R$ 18 */
 // ✍️ SOLUÇÃO DA DUPLA:
 
+let valorPizza = 60;
+let valorRefri = 12;
+let amigos = 4;
+
+let totalFesta = valorPizza + valorRefri;
+
+let valorCadaUm = totalFesta / amigos;
+
+console.log("Cada um paga R$" + valorCadaUm);
+
+let frasePizza = "Cada um paga: R$ " + valorCadaUm;
+document.getElementById("saida".textContent = frasePizza);
 
 
 /* ============================================================
